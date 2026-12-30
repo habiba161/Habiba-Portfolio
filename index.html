@@ -2,777 +2,900 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>Habiba Monem | Front-End & Full-Stack Developer</title>
 
     <meta name="description"
-        content="Portfolio of Habiba Monem, an Information Systems graduate specializing in Front-End Development, Full-Stack Applications, UI/UX Design, and Database Management.">
+          content="Habiba Monem, a Front-End and Full-Stack Developer based in Doha, Qatar, specializing in web development, mobile applications and UI/UX design.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
     <script src="script.js" defer></script>
 </head>
 
 <body>
 
+    <!-- SCROLL PROGRESS -->
 
-    <!-- NAVIGATION BAR -->
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+
+    <!-- NAVIGATION -->
+
     <header class="navbar">
 
-        <a href="#home" class="logo">
-            Habiba<span>.</span>
-        </a>
+        <div class="nav-container">
 
-        <!-- MOBILE MENU BUTTON -->
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu"
-            aria-expanded="false" aria-controls="navLinks">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+            <a href="#home" class="logo">
+                Habiba<span>.</span>
+            </a>
 
-        <!-- NAVIGATION LINKS -->
-        <nav id="navLinks" class="nav-links" aria-label="Main navigation">
+            <nav class="nav-links" id="navLinks">
 
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
-            <a href="#certifications">Certifications</a>
+                <a href="#home">Home</a>
+                <a href="#projects">Work</a>
+                <a href="#about">About</a>
+                <a href="#skills">Expertise</a>
+                <a href="#experience">Experience</a>
+                <a href="#certifications">Certifications</a>
 
-        </nav>
+            </nav>
+
+            <a href="#contact" class="nav-contact">
+                Let's Talk <span>↗</span>
+            </a>
+
+            <button class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
 
     </header>
 
 
     <main>
 
-        <!-- Home Section -->
-        <section id="home" class="hero">
+        <!-- HERO -->
 
-            <!-- LEFT SIDE: INTRODUCTION -->
-            <div class="hero-content">
+        <section class="hero container" id="home">
 
-                <p class="intro">HELLO, I'M HABIBA</p>
+            <div class="hero-top">
 
-                <h1>
-                    Information Systems<br>
-                    <span>Graduate & Developer.</span>
-                </h1>
+                <div class="hero-name">
 
-                <p class="description">
-                    Passionate about Front-End Development,
-                    Full-Stack Development, and UI/UX Design.
-                    I enjoy creating clean, functional, and
-                    user-friendly digital experiences.
+                    <span class="small-line"></span>
+
+                    HABIBA MONEM
+
+                </div>
+
+                <p class="hero-location">
+                    Doha, Qatar
                 </p>
 
-                <div class="buttons">
-                    <a href="#projects" class="btn primary">
-                        View My Work
+            </div>
+
+            <div class="hero-main">
+
+                <h1>
+                    Front-End &amp;<br>
+                    Full-Stack
+                    <em>Developer.</em>
+                </h1>
+
+            </div>
+
+            <div class="hero-bottom">
+
+                <div class="hero-description">
+
+                    <p>
+                        I design and develop web and mobile
+                        applications, combining thoughtful
+                        interface design with full-stack
+                        development.
+                    </p>
+
+                    <p>
+                        Information Systems graduate from the
+                        University of Doha for Science and Technology.
+                    </p>
+
+                </div>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn-primary">
+
+                        Explore My Work
+
+                        <span>↓</span>
+
                     </a>
 
-                    <a href="#contact" class="btn secondary">
-                        Contact Me
+                    <a href="assets/Habiba_Monem.pdf"
+                       download="Habiba_Monem.pdf"
+                       class="btn-secondary">
+
+                        Download CV
+
+                        <span>↗</span>
+
                     </a>
+
                 </div>
 
             </div>
 
-            <!-- RIGHT SIDE: EXPERTISE CARD -->
-            <div class="hero-visual">
+            <div class="hero-footer">
 
-                <div class="home-profile-card">
+                <div class="social-links">
 
-                    <div class="home-profile-header">
-                        <span class="home-profile-symbol" aria-hidden="true">&lt;/&gt;</span>
+                    <a href="https://github.com/habiba161"
+                       target="_blank"
+                       rel="noopener noreferrer">
 
-                        <h2>What I Do</h2>
-                    </div>
+                        GitHub ↗
 
-                    <div class="home-services">
-                        <p>Front-End Development</p>
-                        <p>Full-Stack Applications</p>
-                        <p>UI/UX Design</p>
-                        <p>Database Management</p>
-                    </div>
+                    </a>
 
-                    <div class="home-profile-footer">
-                        <span class="footer-dot" aria-hidden="true"></span>
+                    <a href="https://www.linkedin.com/in/habiba-monem-a850952a72"
+                       class="linkedin-hero"
+                       target="_blank"
+                       rel="noopener noreferrer">
 
-                        <p>Information Systems Graduate | UDST</p>
-                    </div>
+                        LinkedIn ↗
+
+                    </a>
 
                 </div>
+
+                <a href="#projects" class="scroll-link">
+
+                    <span class="scroll-line"></span>
+
+                    SCROLL TO EXPLORE
+
+                </a>
 
             </div>
 
         </section>
 
 
-        <!-- Placeholder sections for later steps -->
+        <!-- SELECTED WORK -->
 
-        <!-- About Me Section -->
-        <section id="about" class="about-section">
+        <section class="section projects" id="projects">
 
-            <div class="section-heading">
-                <p class="section-label">GET TO KNOW ME</p>
-                <h2>About <span>Me.</span></h2>
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <div>
+
+                        <p class="section-label">
+                            01 / PORTFOLIO
+                        </p>
+
+                        <h2>
+                            Selected <em>Work.</em>
+                        </h2>
+
+                    </div>
+
+                    <p class="section-description">
+                        A selection of projects across web
+                        development, mobile applications,
+                        and interface design.
+                    </p>
+
+                </div>
+
+
+                <!-- PROJECT 01 -->
+
+                <article class="project reveal">
+
+                    <button class="project-image campus-bg"
+                            data-project="campuspark"
+                            aria-label="View CampusPark+ project">
+
+                        <img src="images/CampusPark Mobile App.png"
+                             alt="CampusPark+ mobile application"
+                             loading="lazy">
+
+                        <span class="image-arrow">↗</span>
+
+                    </button>
+
+                    <div class="project-info">
+
+                        <div class="project-meta">
+                            <span>01</span>
+                            <span>CAPSTONE PROJECT</span>
+                            <span>2026</span>
+                        </div>
+
+                        <h3>CampusPark+</h3>
+
+                        <h4>
+                            Smart University Parking System
+                        </h4>
+
+                        <p>
+                            I led a multidisciplinary team in
+                            developing a smart parking platform
+                            for UDST. I built the mobile booking
+                            experience and worked on the
+                            administrative dashboard, integrating
+                            license plate recognition and parking
+                            occupancy predictions.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>React Native</span>
+                            <span>FastAPI</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
+                            <span>Python</span>
+
+                        </div>
+
+                        <button class="text-link"
+                                data-project="campuspark">
+
+                            View Case Study
+
+                            <span>↗</span>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROJECT 02 -->
+
+                <article class="project reverse reveal">
+
+                    <button class="project-image football-bg"
+                            data-project="u17"
+                            aria-label="View U17 International Cup project">
+
+                        <img src="images/U17 1.png"
+                             alt="U17 International Cup dashboard"
+                             loading="lazy">
+
+                        <span class="image-arrow">↗</span>
+
+                    </button>
+
+                    <div class="project-info">
+
+                        <div class="project-meta">
+                            <span>02</span>
+                            <span>INTERNSHIP PROJECT</span>
+                            <span>2026</span>
+                        </div>
+
+                        <h3>U17 International Cup</h3>
+
+                        <h4>
+                            Football Tournament Management System
+                        </h4>
+
+                        <p>
+                            As the sole developer during my
+                            internship at Al Kass Sports Channel,
+                            I designed and built a full-stack
+                            application for managing football
+                            tournaments, team records, player
+                            lineups, match events, and automatic
+                            standings.
+                        </p>
+
+                        <div class="tags">
+
+                            <span>JavaScript</span>
+                            <span>Flask</span>
+                            <span>Python</span>
+                            <span>PostgreSQL</span>
+                            <span>SQLAlchemy</span>
+
+                        </div>
+
+                        <button class="text-link"
+                                data-project="u17">
+
+                            View Case Study
+
+                            <span>↗</span>
+
+                        </button>
+
+                    </div>
+
+                </article>
+
             </div>
 
-            <div class="about-container">
+        </section>
 
-                <!-- Left: Introduction -->
-                <div class="about-text">
+
+        <!-- ABOUT -->
+
+        <section class="section container" id="about">
+
+            <div class="about-layout">
+
+                <div class="about-heading reveal">
+
+                    <p class="section-label">
+                        02 / ABOUT ME
+                    </p>
+
+                    <h2>
+                        A little<br>
+                        <em>about me.</em>
+                    </h2>
+
+                </div>
+
+                <div class="about-content reveal">
 
                     <h3>
-                        Turning ideas into meaningful
-                        digital experiences.
+                        I'm Habiba, a developer with an interest
+                        in how digital products look, feel,
+                        and work.
                     </h3>
 
                     <p>
-                        I'm an Information Systems graduate from
-                        the University of Doha for Science and
-                        Technology (UDST), with a strong interest
-                        in Front-End Development, Full-Stack
-                        Development, and UI/UX Design.
+                        I graduated with a Bachelor of Science
+                        in Information Systems from the University
+                        of Doha for Science and Technology.
                     </p>
 
                     <p>
-                        I enjoy creating clean, functional,
-                        and user-friendly websites and applications.
-                        My experience includes web and mobile
-                        development, database management,
-                        and designing digital solutions.
+                        My experience covers front-end and
+                        full-stack development, mobile applications,
+                        database management, and UI/UX design.
+                        I particularly enjoy taking a product
+                        from an initial wireframe through to a
+                        working application.
                     </p>
 
                     <p>
                         During my internship at Al Kass Sports
-                        Channel, I developed a full web application
-                        for managing an international U17
-                        football tournament.
+                        Channel, I independently developed a
+                        football tournament management system.
+                        I also led CampusPark+, a university
+                        capstone project involving industry
+                        collaborators and a multidisciplinary team.
+                    </p>
+
+                    <div class="about-details">
+
+                        <div>
+                            <span>LOCATION</span>
+                            <strong>Doha, Qatar</strong>
+                        </div>
+
+                        <div>
+                            <span>EDUCATION</span>
+                            <strong>B.Sc. Information Systems</strong>
+                        </div>
+
+                        <div>
+                            <span>GRADUATION</span>
+                            <strong>Spring 2026</strong>
+                        </div>
+
+                        <div>
+                            <span>FOCUS</span>
+                            <strong>Development & UI/UX</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERTISE -->
+
+        <section class="section skills-section" id="skills">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <div>
+
+                        <p class="section-label">
+                            03 / SKILLS
+                        </p>
+
+                        <h2>
+                            My <em>Expertise.</em>
+                        </h2>
+
+                    </div>
+
+                    <p class="section-description">
+                        Technologies and tools I use throughout
+                        the design and development process.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-list">
+
+                    <div class="skill-row reveal">
+
+                        <span class="skill-number">01</span>
+
+                        <h3>Front-End Development</h3>
+
+                        <p>
+                            HTML · CSS · JavaScript · React Native
+                        </p>
+
+                    </div>
+
+                    <div class="skill-row reveal">
+
+                        <span class="skill-number">02</span>
+
+                        <h3>Back-End Development</h3>
+
+                        <p>
+                            Python · Flask · FastAPI · Node.js · REST APIs
+                        </p>
+
+                    </div>
+
+                    <div class="skill-row reveal">
+
+                        <span class="skill-number">03</span>
+
+                        <h3>Database Management</h3>
+
+                        <p>
+                            PostgreSQL · Supabase · SQLAlchemy ·
+                            Firebase · Database Design · CRUD
+                        </p>
+
+                    </div>
+
+                    <div class="skill-row reveal">
+
+                        <span class="skill-number">04</span>
+
+                        <h3>UI/UX Design</h3>
+
+                        <p>
+                            Figma · Wireframing · Prototyping ·
+                            User Flows · Responsive Design
+                        </p>
+
+                    </div>
+
+                    <div class="skill-row reveal">
+
+                        <span class="skill-number">05</span>
+
+                        <h3>Data & Analytics</h3>
+
+                        <p>
+                            Power BI · Python · Data Visualization ·
+                            Data Analysis
+                        </p>
+
+                    </div>
+
+                    <div class="skill-row reveal">
+
+                        <span class="skill-number">06</span>
+
+                        <h3>Development & Testing</h3>
+
+                        <p>
+                            Git · GitHub · VS Code · JUnit · JMeter
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section class="section container" id="experience">
+
+            <div class="section-header reveal">
+
+                <div>
+
+                    <p class="section-label">
+                        04 / MY JOURNEY
+                    </p>
+
+                    <h2>
+                        Experience<br>
+                        <em>& Education.</em>
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div class="experience-list">
+
+                <article class="experience-row reveal">
+
+                    <div class="experience-date">
+                        APR 2026 — JUN 2026
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Web Application Developer Intern
+                        </h3>
+
+                        <h4>
+                            Al Kass Sports Channel
+                        </h4>
+
+                    </div>
+
+                    <p>
+                        Independently designed and developed
+                        a full-stack tournament management
+                        application using JavaScript, Flask,
+                        and PostgreSQL. Implemented interactive
+                        lineups, match event tracking, and
+                        automatic standings.
+                    </p>
+
+                </article>
+
+
+                <article class="experience-row reveal">
+
+                    <div class="experience-date">
+                        SEP 2025 — APR 2026
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Capstone Project Team Leader
+                        </h3>
+
+                        <h4>
+                            CampusPark+ · UDST
+                        </h4>
+
+                    </div>
+
+                    <p>
+                        Led a multidisciplinary team developing
+                        a smart parking system. Built mobile
+                        features and integrated backend services
+                        in collaboration with Red Hat, Scalovait,
+                        and Informatica Qatar.
+                    </p>
+
+                </article>
+
+
+                <article class="experience-row reveal">
+
+                    <div class="experience-date">
+                        2023 — 2026
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            B.Sc. Information Systems
+                        </h3>
+
+                        <h4>
+                            University of Doha for Science
+                            and Technology
+                        </h4>
+
+                    </div>
+
+                    <p>
+                        Graduated in Spring 2026 with practical
+                        experience in software development,
+                        database management, systems analysis,
+                        UI/UX design, and software testing.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATIONS -->
+
+        <section class="section certifications"
+                 id="certifications">
+
+            <div class="container">
+
+                <div class="section-header reveal">
+
+                    <div>
+
+                        <p class="section-label">
+                            05 / CONTINUOUS LEARNING
+                        </p>
+
+                        <h2>
+                            <em>Certifications.</em>
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+                <div class="certificate-list">
+
+                    <a href="certificates/IBMDesign20261106-20-5cytwa.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-row reveal">
+
+                        <span class="certificate-number">01</span>
+
+                        <div>
+
+                            <h3>
+                                User Experience Design Fundamentals
+                            </h3>
+
+                            <p>IBM SkillsBuild</p>
+
+                        </div>
+
+                        <span class="certificate-date">
+                            November 2026
+                        </span>
+
+                        <span class="certificate-arrow">↗</span>
+
+                    </a>
+
+
+                    <a href="certificates/Flutter_Certificate.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-row reveal">
+
+                        <span class="certificate-number">02</span>
+
+                        <div>
+
+                            <h3>Introduction to Flutter</h3>
+
+                            <p>Flutter Development Course</p>
+
+                        </div>
+
+                        <span class="certificate-date">
+                            November 2026
+                        </span>
+
+                        <span class="certificate-arrow">↗</span>
+
+                    </a>
+
+
+                    <a href="certificates/figma_certificate.pdf"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="certificate-row reveal">
+
+                        <span class="certificate-number">03</span>
+
+                        <div>
+
+                            <h3>Introduction to Figma</h3>
+
+                            <p>Figma</p>
+
+                        </div>
+
+                        <span class="certificate-date">
+                            November 2026
+                        </span>
+
+                        <span class="certificate-arrow">↗</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="contact-section" id="contact">
+
+            <div class="container">
+
+                <div class="contact-main reveal">
+
+                    <p class="section-label">
+                        06 / GET IN TOUCH
+                    </p>
+
+                    <h2>
+                        Let's work<br>
+                        <em>together.</em>
+                    </h2>
+
+                    <p class="contact-description">
+                        I'm open to opportunities in front-end
+                        development, full-stack development,
+                        and UI/UX design.
+                    </p>
+
+                    <a href="mailto:habibaosama161@gmail.com"
+                       class="contact-email">
+
+                        habibaosama161@gmail.com
+
+                        <span>↗</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="contact-bottom">
+
+                    <div class="contact-links">
+
+                        <a href="https://github.com/habiba161"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            GitHub ↗
+
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/habiba-monem-a85095272"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            LinkedIn ↗
+
+                        </a>
+
+                        <a href="tel:+97477909752">
+                            +974 7790 9752
+                        </a>
+
+                    </div>
+
+                    <a href="assets/Habiba_Monem.pdf"
+                       download="Habiba_Monem.pdf"
+                       class="contact-cv">
+
+                        Download CV ↓
+
+                    </a>
+
+                </div>
+
+
+                <footer>
+
+                    <p>
+                        © <span id="year"></span> Habiba Monem
                     </p>
 
                     <p>
-                        I also led the development of CampusPark+,
-                        a smart parking system designed to
-                        improve the university parking experience.
+                        Designed & developed by Habiba Monem
                     </p>
 
-                    <div class="about-tags">
-
-                        <span>Full-Stack Development</span>
-                        <span>Front-End Development</span>
-                        <span>Back-End Development</span>
-                        <span>UI/UX Design</span>
-                        <span>Database Management</span>
-                        <span>Problem Solving</span>
-                    </div>
-
-                </div>
-
-                <!-- Right: Education and Experience -->
-                <div class="about-info">
-
-                    <div class="info-card">
-                        <div class="card-icon" aria-hidden="true">01</div>
-
-                        <div>
-                            <h4>Education</h4>
-                            <h5>B.Sc. Information Systems</h5>
-                            <p>
-                                University of Doha for
-                                Science and Technology
-                            </p>
-                            <span>Winter 2023 - Graduated Spring 2026</span>
-                        </div>
-                    </div>
-
-                    <div class="info-card">
-                        <div class="card-icon" aria-hidden="true">02</div>
-
-                        <div>
-                            <h4>Internship Experience</h4>
-                            <h5>Web Application Developer Intern</h5>
-                            <p>Al Kass Sports Channel, Doha</p>
-                            <span>April - June 2026</span>
-                        </div>
-                    </div>
-
-                    <div class="info-card">
-                        <div class="card-icon" aria-hidden="true">03</div>
-
-                        <div>
-                            <h4>Career Interests</h4>
-                            <h5>Software Development & Design</h5>
-                            <p>
-                                Full-Stack, Front-End, Back-End
-                                and UI/UX Design
-                            </p>
-                            <span>Based in Qatar</span>
-                        </div>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- PROJECTS SECTION -->
-        <section id="projects" class="projects-section">
-
-            <div class="section-heading">
-                <p class="section-label">MY WORK</p>
-                <h2>Featured <span>Projects.</span></h2>
-                <p class="projects-intro">
-                    Explore my work in software development,
-                    database management, and UI/UX design.
-                </p>
-            </div>
-
-            <div class="projects-grid">
-
-                <!-- CAMPUSPARK+ -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="images/CampusPark Mobile App.png" alt="CampusPark+ mobile application" loading="lazy">
-                    </div>
-
-                    <div class="project-content">
-                        <span class="project-category">
-                            CAPSTONE PROJECT
-                        </span>
-
-                        <h3>CampusPark+</h3>
-                        <p class="project-subtitle">
-                            Smart University Parking System
-                        </p>
-
-                        <p class="project-description">
-                            A smart parking system developed for UDST
-                            to simplify parking reservations and
-                            improve parking management. It integrates
-                            a mobile application, license plate
-                            recognition, occupancy prediction,
-                            and a security dashboard.
-                        </p>
-
-                        <div class="project-tech">
-                            <span>React Native</span>
-                            <span>FastAPI</span>
-                            <span>Python</span>
-                            <span>PostgreSQL</span>
-                            <span>Supabase</span>
-                            <span>REST API</span>
-                        </div>
-
-                        <button class="project-btn" data-project="campuspark">
-                            View Project Details
-                            <span aria-hidden="true">&rarr;</span>
-                        </button>
-                    </div>
-                </article>
-
-                <!-- U17 INTERNATIONAL CUP -->
-                <article class="project-card">
-                    <div class="project-image">
-                        <img src="images/U17 1.png" alt="U17 International Cup web application" loading="lazy">
-                    </div>
-
-                    <div class="project-content">
-                        <span class="project-category">
-                            INTERNSHIP PROJECT
-                        </span>
-
-                        <h3>U17 International Cup</h3>
-                        <p class="project-subtitle">
-                            Football Tournament Management System
-                        </p>
-
-                        <p class="project-description">
-                            A full-stack web application developed
-                            during my internship at Al Kass Sports
-                            Channel. It supports tournament management,
-                            team and player records, match events,
-                            lineups, and automatic standings.
-                        </p>
-
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>Flask</span>
-                            <span>PostgreSQL</span>
-                            <span>SQLAlchemy</span>
-                        </div>
-
-                        <button class="project-btn" data-project="u17">
-                            View Project Details
-                            <span aria-hidden="true">&rarr;</span>
-                        </button>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- PROJECT DETAILS MODAL -->
-        <div class="project-modal" id="projectModal" aria-hidden="true">
-            <div class="modal-overlay"></div>
-
-            <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
-
-                <button class="modal-close" aria-label="Close project details">
-                    &times;
-                </button>
-
-                <h2 id="modalTitle"></h2>
-                <p id="modalDescription"></p>
-
-                <div class="modal-gallery" id="modalGallery"></div>
-
-                <div id="modalVideo" class="modal-video"></div>
-
-
-                <h3>Key Contributions</h3>
-                <ul id="modalFeatures"></ul>
-
-            </div>
-        </div>
-
-
-
-        <!-- ==================================
-     SKILLS SECTION
-================================== -->
-
-        <section id="skills" class="skills-section">
-
-            <div class="section-heading">
-                <p class="section-label">WHAT I WORK WITH</p>
-                <h2>Technical <span>Skills.</span></h2>
-
-                <p class="skills-intro">
-                    Technologies and tools I use to design,
-                    develop, and manage digital solutions.
-                </p>
-            </div>
-
-            <div class="skills-grid">
-
-                <!-- FRONT-END -->
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        &lt;/&gt;
-                    </div>
-
-                    <h3>Front-End Development</h3>
-
-                    <div class="skill-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                        <span>React Native</span>
-                    </div>
-                </div>
-
-                <!-- BACK-END -->
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        BE
-                    </div>
-
-                    <h3>Back-End Development</h3>
-
-                    <div class="skill-tags">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>FastAPI</span>
-                        <span>Node.js</span>
-                        <span>REST APIs</span>
-                    </div>
-                </div>
-
-                <!-- DATABASE -->
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        DB
-                    </div>
-
-                    <h3>Database Management</h3>
-
-                    <div class="skill-tags">
-                        <span>PostgreSQL</span>
-                        <span>Supabase</span>
-                        <span>SQLAlchemy</span>
-                        <span>Firebase</span>
-                        <span>Database Design</span>
-                        <span>CRUD Operations</span>
-                    </div>
-                </div>
-
-                <!-- UI/UX -->
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        UX
-                    </div>
-
-                    <h3>UI/UX Design</h3>
-
-                    <div class="skill-tags">
-                        <span>Figma</span>
-                        <span>Wireframing</span>
-                        <span>Prototyping</span>
-                        <span>User Flows</span>
-                        <span>Responsive Design</span>
-                    </div>
-                </div>
-
-                <!-- DATA & ANALYTICS -->
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        DA
-                    </div>
-
-                    <h3>Data & Analytics</h3>
-
-                    <div class="skill-tags">
-                        <span>Power BI</span>
-                        <span>Python</span>
-                        <span>Data Visualization</span>
-                        <span>Data Analysis</span>
-                    </div>
-                </div>
-
-                <!-- TOOLS & TESTING -->
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        DEV
-                    </div>
-
-                    <h3>Development Tools & Testing</h3>
-
-                    <div class="skill-tags">
-                        <span>Git</span>
-                        <span>GitHub</span>
-                        <span>VS Code</span>
-                        <span>JUnit</span>
-                        <span>JMeter</span>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- EXPERIENCE & EDUCATION SECTION -->
-        <section id="experience" class="experience-section">
-
-            <div class="section-heading">
-                <p class="section-label">MY JOURNEY</p>
-                <h2>Experience & <span>Education.</span></h2>
-                <p class="experience-intro">
-                    My professional, academic, and project experience.
-                </p>
-            </div>
-
-            <div class="journey-grid">
-
-                <!-- EXPERIENCE -->
-                <div class="journey-column">
-                    <h3 class="journey-title">
-                        <span class="journey-icon">01</span>
-                        Professional & Project Experience
-                    </h3>
-
-                    <div class="timeline">
-
-                        <!-- AL KASS -->
-                        <article class="timeline-card">
-                            <span class="timeline-date">
-                                April 2026 - June 2026
-                            </span>
-
-                            <h4>Web Application Developer Intern</h4>
-
-                            <p class="timeline-organization">
-                                Al Kass Sports Channel | Doha, Qatar
-                            </p>
-
-                            <p class="timeline-description">
-                                Developed a full-stack football tournament
-                                management web application during my internship.
-                            </p>
-
-                            <h5>Key Contributions</h5>
-                            <ul>
-                                <li>Developed the U17 International Cup web application.</li>
-                                <li>Built responsive interfaces using HTML, CSS, and JavaScript.</li>
-                                <li>Developed backend functionality with Python and Flask.</li>
-                                <li>Managed PostgreSQL data using SQLAlchemy.</li>
-                                <li>Implemented team, player, match, and lineup management.</li>
-                                <li>Developed match events and automatic standings.</li>
-                            </ul>
-
-                            <div class="journey-tags">
-                                <span>JavaScript</span>
-                                <span>Flask</span>
-                                <span>Python</span>
-                                <span>PostgreSQL</span>
-                                <span>SQLAlchemy</span>
-                            </div>
-                        </article>
-
-                        <!-- CAMPUSPARK+ -->
-                        <article class="timeline-card">
-                            <span class="timeline-date">
-                                September 2025 - April 2026
-                            </span>
-
-                            <h4>Capstone Project Team Leader</h4>
-
-                            <p class="timeline-organization">
-                                CampusPark+ | UDST
-                            </p>
-
-                            <p class="timeline-description">
-                                Led the development of a smart university
-                                parking system designed to improve parking
-                                reservations, occupancy management, and
-                                campus security.
-
-                                The project involved collaboration with
-                                Red Hat, Scalovait, and Informatica Qatar.
-                            </p>
-
-                            <h5>Key Contributions</h5>
-                            <ul>
-                                <li>Led and coordinated the development team.</li>
-                                <li>Developed mobile application features using React Native.</li>
-                                <li>Integrated backend services using FastAPI and REST APIs.</li>
-                                <li>Managed PostgreSQL data through Supabase.</li>
-                                <li>Implemented parking reservation workflows.</li>
-                                <li>Integrated OCR and occupancy prediction features.</li>
-                                <li>Coordinated activities with industry collaborators.</li>
-                            </ul>
-
-                            <div class="journey-tags">
-                                <span>Team Leadership</span>
-                                <span>React Native</span>
-                                <span>FastAPI</span>
-                                <span>PostgreSQL</span>
-                                <span>Supabase</span>
-                            </div>
-
-                            <div class="collaboration-info">
-                                <h5>Industry Collaboration</h5>
-                                <div class="collaboration-tags">
-                                    <span>Red Hat</span>
-                                    <span>Scalovait</span>
-                                    <span>Informatica Qatar</span>
-                                </div>
-                            </div>
-                        </article>
-
-                    </div>
-                </div>
-
-                <!-- EDUCATION -->
-                <div class="journey-column">
-                    <h3 class="journey-title">
-                        <span class="journey-icon">02</span>
-                        Education
-                    </h3>
-
-                    <div class="timeline">
-                        <article class="timeline-card">
-                            <span class="timeline-date">
-                                Winter 2023 - Spring 2026
-                            </span>
-
-                            <h4>
-                                Bachelor of Science in Information Systems
-                            </h4>
-
-                            <p class="timeline-organization">
-                                University of Doha for Science and
-                                Technology (UDST)
-                            </p>
-
-                            <p class="timeline-description">
-                                Gained practical experience in software
-                                development, database management, systems
-                                analysis, UI/UX design, and information
-                                technology solutions.
-                            </p>
-
-                            <h5>Academic Highlights</h5>
-                            <ul>
-                                <li>Led the CampusPark+ capstone project.</li>
-                                <li>Developed web and mobile applications.</li>
-                                <li>Worked with relational databases and APIs.</li>
-                                <li>Applied software testing methodologies.</li>
-                                <li>Developed user-centered digital solutions.</li>
-                            </ul>
-
-                            <div class="journey-tags">
-                                <span>Information Systems</span>
-                                <span>Software Development</span>
-                                <span>Database Management</span>
-                                <span>UI/UX Design</span>
-                            </div>
-                        </article>
-
-                    </div>
-
-
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CERTIFICATIONS SECTION -->
-        <section id="certifications" class="certifications-section">
-
-            <div class="section-heading">
-                <p class="section-label">CONTINUOUS LEARNING</p>
-                <h2>My <span>Certifications.</span></h2>
-                <p class="certifications-intro">
-                    Courses and certifications that strengthen my
-                    development and design skills.
-                </p>
-            </div>
-
-            <div class="certifications-grid">
-
-                <article class="certificate-card">
-                    <span class="certificate-icon">UX</span>
-                    <h3>User Experience Design Fundamentals</h3>
-                    <p>IBM SkillsBuild</p>
-                    <span class="certificate-date">November 2026</span>
-
-                    <a href="certificates/IBMDesign20261106-20-5cytwa.pdf" target="_blank" rel="noopener noreferrer"
-                        class="certificate-link">
-                        View Certificate &rarr;
+                    <a href="#home">
+                        Back to top ↑
                     </a>
-                </article>
 
-                <article class="certificate-card">
-                    <span class="certificate-icon">DEV</span>
-                    <h3>Introduction to Flutter</h3>
-                    <p>Flutter Development Course</p>
-                    <span class="certificate-date">November 2026</span>
+                </footer>
 
-                    <a href="certificates/Flutter_Certificate.pdf" target="_blank" rel="noopener noreferrer"
-                        class="certificate-link">
-                        View Certificate &rarr;
-                    </a>
-                </article>
-
-
-                <article class="certificate-card">
-                    <span class="certificate-icon">UI</span>
-
-                    <h3>Introduction to Figma</h3>
-
-                    <p>Figma</p>
-
-                    <span class="certificate-date">November 2026</span>
-
-                    <a href="certificates/figma_certificate.pdf" target="_blank" rel="noopener noreferrer"
-                        class="certificate-link">
-                        View Certificate &rarr;
-                    </a>
-                </article>
-
-
-            </div>
-        </section>
-
-
-        <!-- ==================================
-     CONTACT SECTION
-================================== -->
-
-        <section id="contact" class="contact-section">
-
-            <div class="section-heading">
-                <p class="section-label">LET'S CONNECT</p>
-                <h2>Get In <span>Touch.</span></h2>
-
-                <p class="contact-intro">
-                    I'm open to opportunities in Front-End Development,
-                    Full-Stack Development, and UI/UX Design.
-                    Feel free to reach out!
-                </p>
-            </div>
-
-            <div class="contact-container">
-
-                <!-- EMAIL -->
-                <a href="mailto:habibaosama161@gmail.com" class="contact-card">
-                    <div class="contact-icon">✉</div>
-                    <div class="contact-details">
-                        <h3>Email</h3>
-                        <p>habibaosama161@gmail.com</p>
-                    </div>
-                </a>
-
-                <!-- PHONE -->
-                <a href="tel:+97477909752" class="contact-card">
-                    <div class="contact-icon">☎</div>
-                    <div class="contact-details">
-                        <h3>Phone</h3>
-                        <p>+974 77909752</p>
-                    </div>
-                </a>
-
-                <!-- GITHUB -->
-                <a href="https://github.com/habiba161" target="_blank" rel="noopener noreferrer" class="contact-card">
-                    <div class="contact-icon">GH</div>
-                    <div class="contact-details">
-                        <h3>GitHub</h3>
-                        <p>github.com/habiba161</p>
-                    </div>
-                </a>
-
-                <!-- LINKEDIN -->
-                <a href="https://www.linkedin.com/in/habiba-monem-a85095272" target="_blank" rel="noopener noreferrer"
-                    class="contact-card">
-                    <div class="contact-icon">in</div>
-                    <div class="contact-details">
-                        <h3>LinkedIn</h3>
-                        <p>View My Profile</p>
-                    </div>
-                </a>
-
-            </div>
-
-            <!-- DOWNLOAD CV -->
-            <div class="contact-cv">
-                <h3>Want to know more about my experience?</h3>
-
-                <a href="assets/HABIBA's CV.pdf" download="Habiba_Monem_CV.pdf" class="cv-download-btn">
-                    ↓ Download My CV
-                </a>
             </div>
 
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; <span id="year"></span> Habiba. All rights reserved.</p>
-    </footer>
+
+    <!-- PROJECT MODAL -->
+
+    <dialog class="project-modal"
+            id="projectModal"
+            aria-labelledby="modalTitle">
+
+        <div class="modal-content">
+
+            <div class="modal-top">
+
+                <p class="section-label">
+                    PROJECT CASE STUDY
+                </p>
+
+                <button class="modal-close"
+                        id="closeModal"
+                        aria-label="Close project">
+
+                    ×
+
+                </button>
+
+            </div>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <div class="modal-gallery"
+                 id="modalGallery"></div>
+
+            <div class="modal-video"
+                 id="modalVideo"></div>
+
+            <h3>My Contributions</h3>
+
+            <ul id="modalFeatures"></ul>
+
+        </div>
+
+    </dialog>
 
 </body>
 
